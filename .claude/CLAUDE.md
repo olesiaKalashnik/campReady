@@ -12,12 +12,27 @@
 
 **Current Stage:** Planning and design phase
 
-## Core Features (Initial Brainstorming)
+## Documentation
 
-- **Bus Planning:** Calculate and arrange bus transportation needs
-- **Seating Arrangements:** Organize students at dining tables
-- **Lodging Management:** Handle roommate assignments and room allocations
-- **Student Management:** Track student information, special needs, dietary restrictions
+This project has comprehensive planning documentation that Claude should reference:
+
+- **[/docs/FEATURES.md](../docs/FEATURES.md)** - Complete feature roadmap (MVP through Phase 4)
+  - Core features: Trips, Students, Buses, Rooms
+  - Enhanced features: Auto-rebalancing, Chaperones, Batch import
+  - Advanced features: Parent portal, Payments, Communications
+  - Critical UX flows and success metrics
+
+- **[/docs/OBSERVABILITY.md](../docs/OBSERVABILITY.md)** - Monitoring and logging strategy
+  - Technology stack: Sentry (errors), Axiom (logs), Vercel Analytics
+  - Privacy-first logging (no PII)
+  - Implementation guide with code examples
+  - Alert configuration and cost estimates
+
+- **[/docs/PROJECT_STRUCTURE.md](../docs/PROJECT_STRUCTURE.md)** - Project organization guide
+  - Directory structure (App Router, components, lib, etc.)
+  - Route groups, Server Actions vs API routes
+  - Type safety patterns, validation with Zod
+  - Import aliases and naming conventions
 
 ## Technology Stack (Recommended - 2026)
 
@@ -68,10 +83,19 @@
 - **Potential:** Room for growth if successful
 - **Scalability:** Build with modern practices but don't over-optimize prematurely
 
+## Observability Stack
+
+- **Error Tracking:** Sentry (free tier)
+- **Logging:** Axiom (free tier)
+- **Analytics:** Vercel Analytics (included)
+- **Database Monitoring:** Neon Dashboard (included)
+- **Total Cost:** $0/month for MVP
+
+See [/docs/OBSERVABILITY.md](../docs/OBSERVABILITY.md) for implementation details.
+
 ## Open Questions
 
-- Exact feature priority and MVP scope
-- Data model details
+- Data model details (in progress)
 - UI/UX requirements
 - Offline capabilities needed?
 
