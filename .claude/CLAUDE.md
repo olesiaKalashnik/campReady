@@ -34,6 +34,12 @@ This project has comprehensive planning documentation that Claude should referen
   - Type safety patterns, validation with Zod
   - Import aliases and naming conventions
 
+- **[/docs/DATA_MODEL.md](../docs/DATA_MODEL.md)** - Database schema design
+  - Entity relationships (Organization → Trips → Students/Buses/Rooms)
+  - 6 core tables for MVP with Drizzle schema definitions
+  - Multi-tenancy patterns and security considerations
+  - Common queries, validation, and migration strategy
+
 ## Technology Stack (Recommended - 2026)
 
 ### Frontend
@@ -95,7 +101,6 @@ See [/docs/OBSERVABILITY.md](../docs/OBSERVABILITY.md) for implementation detail
 
 ## Open Questions
 
-- Data model details (in progress)
 - UI/UX requirements
 - Offline capabilities needed?
 
