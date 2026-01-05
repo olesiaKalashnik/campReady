@@ -30,8 +30,19 @@
 ### Backend
 - **Database:** PostgreSQL (via Neon or Supabase)
 - **ORM:** Drizzle ORM
-- **Authentication:** Better-Auth or Clerk (TBD)
+- **Authentication:** Clerk
 - **Why:** Relational data fits the domain perfectly, modern tooling
+
+### Authentication Strategy
+- **Provider:** Clerk
+- **Multi-tenancy:** Organization-based (each school is an organization)
+- **OAuth:** Google and Microsoft (teachers use work accounts)
+- **Rationale:**
+  - Security & compliance handled professionally (SOC 2, GDPR, COPPA)
+  - Built-in organizations perfect for multi-school support
+  - Minimal risk of security errors in solo development
+  - Handles kids' data with appropriate safeguards
+  - Free tier up to 10,000 MAU, then $25/month
 
 ### Deployment
 - **Platform:** Vercel
@@ -62,7 +73,6 @@
 - Exact feature priority and MVP scope
 - Data model details
 - UI/UX requirements
-- Authentication requirements (multi-school support?)
 - Offline capabilities needed?
 
 ## Project Philosophy
